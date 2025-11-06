@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - LearnHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LearnHub</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="courses">
+            <h1>Our Courses</h1>
+            <div class="course-list">
+                <div class="course">
+                    <h2>Introduction to Programming</h2>
+                    <p>Learn the basics of coding with Python.</p>
+                    <a href="#" class="btn">Start Course</a>
+                </div>
+                <div class="course">
+                    <h2>Basic Math Fundamentals</h2>
+                    <p>Master algebra and geometry.</p>
+                    <a href="#" class="btn">Start Course</a>
+                </div>
+            </div>
+        </section>
+        <section class="quiz">
+            <h2>Quick Quiz: What is a Variable?</h2>
+            <form id="quiz-form">
+                <label><input type="radio" name="q1" value="a"> A container for data</label><br>
+                <label><input type="radio" name="q1" value="b"> A type of loop</label><br>
+                <label><input type="radio" name="q1" value="c"> A function</label><br>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="quiz-result"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 LearnHub. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
